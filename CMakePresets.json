@@ -29,6 +29,17 @@
             }
         },
         {
+            "name": "max78000fthr",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build-maxim/max78000fthr",
+            "cacheVariables": {
+                "PLATFORM": "maxim",
+                "BOARD": "max78000fthr",
+                "TARGET": "max78000",
+                "USE_VENDOR_TOOLCHAIN": "OFF"
+            }
+        },
+        {
             "name": "dk-e8-rtss-hp",
             "generator": "Ninja",
             "binaryDir": "${sourceDir}/build-alif/rtss_hp",
