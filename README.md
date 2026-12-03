@@ -58,7 +58,7 @@ cmake --build <build dir> --target flash
 |---|---|---|
 | Alif | `dk-e8-rtss-hp`, `dk-e8-rtss-he` | `build-alif/rtss_hp`, `build-alif/rtss_he` |
 | Maxim | `max32655fthr`, `max32650fthr` | `build-maxim/<preset>` |
-| STM32 | `nucleo-h753zi`, `nucleo-c5a3zg` | `build-stm32/<preset>` |
+| STM32 | `nucleo-h753zi`, `nucleo-h563zi`, `nucleo-f756zg`, `nucleo-f767zi`, `nucleo-c5a3zg` | `build-stm32/<preset>` |
 
 ## License
 

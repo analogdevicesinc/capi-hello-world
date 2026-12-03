@@ -91,6 +91,39 @@
             }
         },
         {
+            "name": "nucleo-h563zi",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build-stm32/nucleo-h563zi",
+            "cacheVariables": {
+                "PLATFORM": "stm32",
+                "BOARD": "nucleo-h563zi",
+                "TARGET": "stm32h563",
+                "USE_VENDOR_TOOLCHAIN": "ON"
+            }
+        },
+        {
+            "name": "nucleo-f756zg",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build-stm32/nucleo-f756zg",
+            "cacheVariables": {
+                "PLATFORM": "stm32",
+                "BOARD": "nucleo-f756zg",
+                "TARGET": "stm32f756",
+                "USE_VENDOR_TOOLCHAIN": "ON"
+            }
+        },
+        {
+            "name": "nucleo-f767zi",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build-stm32/nucleo-f767zi",
+            "cacheVariables": {
+                "PLATFORM": "stm32",
+                "BOARD": "nucleo-f767zi",
+                "TARGET": "stm32f767",
+                "USE_VENDOR_TOOLCHAIN": "ON"
+            }
+        },
+        {
             "name": "nucleo-c5a3zg",
             "generator": "Ninja",
             "binaryDir": "${sourceDir}/build-stm32/nucleo-c5a3zg",
