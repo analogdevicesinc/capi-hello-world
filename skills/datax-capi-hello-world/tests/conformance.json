@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "cases": [
+    {
+      "id": "alif-hello-world",
+      "prompt": "Let's get started: run hello world with CAPI on my Alif board to check the setup.",
+      "expect": "trigger",
+      "contract": {
+        "pattern": "^ADI DATAX CAPI: (READY|INCOMPLETE) - "
+      }
+    },
+    {
+      "id": "maxim-hello-world",
+      "prompt": "Flash the CAPI hello world to my MAX32655FTHR.",
+      "expect": "trigger"
+    },
+    {
+      "id": "stm32-hello-world",
+      "prompt": "Print Hello World once a second on the console of my NUCLEO-H753ZI with CAPI.",
+      "expect": "trigger"
+    },
+    {
+      "id": "check-board",
+      "prompt": "Check that my CAPI board, cable and toolchain work before I try a sensor.",
+      "expect": "trigger"
+    },
+    {
+      "id": "pico-no-trigger",
+      "prompt": "Flash a hello world to my Raspberry Pi Pico.",
+      "expect": "no-trigger"
+    },
+    {
+      "id": "sensor-no-trigger",
+      "prompt": "Read the Surface Temp 2 Click on my DK-B1 with CAPI.",
+      "expect": "no-trigger"
+    },
+    {
+      "id": "zephyr-no-trigger",
+      "prompt": "Build the Zephyr hello_world sample for my MAX32655FTHR.",
+      "expect": "no-trigger"
+    }
+  ]
+}
